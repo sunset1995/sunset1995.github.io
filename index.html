@@ -1,867 +1,556 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-143354296-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheng Sun</title>
+  <meta name="description" content="Cheng Sun, research scientist at NVIDIA Research Taiwan. 3D reconstruction, novel view synthesis and scene understanding.">
+  <meta name="google-site-verification" content="zTn5k4uR8M5ulbD97RtehwXhTTfyIYD4zgdiiQsMn6Q" />
+  <meta name="msvalidate.01" content="3CC0A964D32EA3E8561E23E2DF370684" />
+  <meta property="og:title" content="Cheng Sun">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sunset1995.github.io/">
+  <meta property="og:site_name" content="Cheng Sun">
+  <meta property="og:image" content="https://sunset1995.github.io/imgs/sunset.jpg">
+  <meta property="og:description" content="Cheng Sun, research scientist at NVIDIA Research Taiwan. 3D reconstruction, novel view synthesis and scene understanding.">
+  <link rel="canonical" href="https://sunset1995.github.io/">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="homepage.js"></script>
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-143354296-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-      gtag('config', 'UA-143354296-1');
-    </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Cheng Sun</title>
-    <meta name="keywords" content="Cheng Sun, 孫誠, Sunset, sunset1995">
-    <meta name="description" content="I am a research scientist at NVIDIA Research Taiwan, specializing in 3D reconstruction, understanding, and their practical applications. I earned my Ph.D. from the Institute of Information Systems and Applications at National Tsing Hua University.">
-    <meta name="google-site-verification" content="zTn5k4uR8M5ulbD97RtehwXhTTfyIYD4zgdiiQsMn6Q" />
-    <meta name="msvalidate.01" content="3CC0A964D32EA3E8561E23E2DF370684" />
-    <meta property="og:title" content="Cheng Sun">
-    <meta name="og:description" content="I am a research scientist at NVIDIA Research Taiwan, specializing in 3D reconstruction, understanding, and their practical applications. I earned my Ph.D. from the Institute of Information Systems and Applications at National Tsing Hua University.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sunset1995.github.io/">
-    <meta property="og:site_name" content="Cheng Sun">
-    <meta property="og:image" content="https://sunset1995.github.io/imgs/sunset.jpg">
-
-    <link rel="icon" href="./favicon.ico">
-    <link rel="stylesheet" href="./font-awesome-4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./style-teaser.css">
-    <link rel="stylesheet" href="./style-experience.css">
-    <link rel="stylesheet" href="./style-publications.css">
-    <link rel="stylesheet" href="./style-projects.css">
+    gtag('config', 'UA-143354296-1');
+  </script>
 </head>
-<body>
-
-    <div id="teaser">
-        <div role="left">
-            <div role="my-head-container">
-                <div role="my-head"></div>
-            </div>
-            <h1>Cheng Sun</h1>
-            <section role="personal-link">
-                <div>
-                    <a href="mailto:chengsun@gapp.nthu.edu.tw" target="_blank"><i class="fa fa-envelope-o fa-2x"></i></a>
-                    <a href="https://github.com/sunset1995" target="_blank"><i class="fa fa-github fa-2x"></i></a>
-                    <a href="https://scholar.google.com/citations?user=JP0fuKAAAAAJ" target="_blank"><i class="ai ai-google-scholar fa-2x"></i></a>
-                    <a href="https://www.semanticscholar.org/author/Cheng-Sun/2118830989" target="_blank"><i class="ai ai-semantic-scholar fa-2x"></i></a>
-                </div>
-            </section>
+<body id="top">
+  <a class="skip" href="#publications">Skip to publications</a>
+  <div class="page">
+    <header>
+      <a class="mark" href="#top" aria-label="Cheng Sun, home">
+        <svg width="48" height="36" viewBox="0 0 48 36" fill="currentColor" aria-hidden="true">
+          <path d="M6 21a18 18 0 0 1 36 0Z"/>
+          <path d="M0 24h48v2H0zm6 5h36v2H6zm9 5h18v2H15z"/>
+        </svg>
+      </a>
+      <nav aria-label="On this page">
+        <a href="#research">Featured</a>
+        <a href="#publications">Publications</a>
+        <a href="#software">Open source</a>
+        <a href="#experience">Experience</a>
+      </nav>
+    </header>
+    <section class="bio" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Cheng Sun <span lang="zh-Hant">孫誠</span></h1>
+        <p class="role">Research Scientist <span>at</span> <a href="https://research.nvidia.com/labs/twn/author/cheng-sun/" target="_blank" rel="noopener noreferrer">NVIDIA Research Taiwan</a></p>
+        <p class="focus">I study how computers reconstruct and understand 3D scenes from images. My work spans novel view synthesis, real-time rendering, and scene segmentation.</p>
+        <div class="contacts">
+          <a href="mailto:chengsun@gapp.nthu.edu.tw">Email</a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=JP0fuKAAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://github.com/sunset1995" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.semanticscholar.org/author/Cheng-Sun/2118830989" target="_blank" rel="noopener noreferrer">Semantic Scholar</a>
         </div>
-        <div role="right">
-            <h2>About me</h2>
-            <p>
-                I am a research scientist at NVIDIA Research Taiwan, specializing in 3D reconstruction, understanding, and their practical applications.
-                I earned my Ph.D. from the Institute of Information Systems and Applications at National Tsing Hua University.
-                <!-- <br><br>
-                Find my resume <a href="./Cheng_Sun_Resume.pdf" target="_blank">here</a> (last update Dec 11, 2023).
-                <br><br>
-                I'm actively seeking research interns for the year 2024! Find more detail in this  <a href="https://docs.google.com/forms/d/e/1FAIpQLScRTBslGg9gUHCZPvMrByNA3WVFN6y-rwnIi-2JQgVP2jYmsg/viewform?usp=sf_link" target="_blank">Application form</a>. -->
-            </p>
-
-            <h3>Experience</h3>
-            <table class="timeline">
-            <tbody>
-                <tr>
-                    <td>2023/09</td> <td>-</td> <td>Now</td>     <td class="tdmain">NVIDIA research scientist, Taipei</td>
-                </tr>
-                <tr>
-                    <td>2022/06</td> <td>-</td> <td>2022/12</td> <td class="tdmain">Meta research scientist intern, Redmond</td>
-                </tr>
-                <tr>
-                    <td>2018/09</td> <td>-</td> <td>2023/07</td> <td class="tdmain">National Tsing Hua University, Hsinchu</td>
-                </tr>
-            </tbody>
-            </table>
-        </div>
-    </div>
-
+      </div>
+      <img class="portrait" src="imgs/sunset.jpg" alt="Cheng Sun">
+    </section>
     <main>
-
-        <!-- Publicaction section below -->
-        <h2>Publications</h2>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned highlight">
-            <div role="left">
-                <img src="imgs/svraster.jpg">
+      <section id="research">
+        <div class="heading">
+          <h2>Featured research</h2>
+        </div>
+        <div class="features">
+          <article>
+            <a class="scene phone" href="media/ttb.mp4" aria-label="Watch the TTB Hugging Face demo viewed on an iPhone" aria-haspopup="dialog"
+               data-title="TTB · Hugging Face demo" data-caption="Viewed on an iPhone.&#10;Inference runs on a remote GPU.">
+              <video muted loop playsinline preload="none" poster="media/ttb.jpg" src="media/ttb.mp4" aria-label="Exploring a garden in the TTB Hugging Face demo through an iPhone browser"></video>
+            </a>
+            <div>
+              <div class="meta">NeurIPS 2026 <strong>Spotlight</strong></div>
+              <h3><a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">TTB</a></h3>
+              <p>TTB bakes the cross-view attention layers of regression-based Transformers into MLPs. It trades extra reconstruction time for fast, high-quality rendering.</p>
+              <div class="links">
+                <a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2611.17331" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://huggingface.co/spaces/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Demo</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Sparse Voxels Rasterization: Real-time High-fidelity Radiance Field Rendering</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>, <a href="https://jaesung-choe.github.io/" target="_blank">Jaesung Choe</a>, <a href="https://research.nvidia.com/person/charles-loop" target="_blank">Charles Loop</a>, <a href="https://www.cs.cornell.edu/~weichiu/" target="_blank">Wei-Chiu Ma</a>, <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank">Yu-Chiang Frank Wang</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Sparse Voxel</span>, <span class="conference">Rasterization</span>, <span class="conference">Volume Rendering</span>, <span class="conference">Volume Fusion</span>
-                </p>
-                <p role="links">
-                    <a href="https://svraster.github.io/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                    <a href="https://arxiv.org/abs/2412.04459" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/NVlabs/svraster" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                </p>
-                <p role="others">
-                    Faithfully representing scenes by adaptive sparse voxels. Speedy rendering by rasterization. Seamlessly compatible with grid-based algorithms like volume fusion and marching cubes.
-                </p>
+          </article>
+          <article>
+            <a class="scene" href="media/dvsm.mp4" aria-label="Watch the offline DVSM render" aria-haspopup="dialog" data-title="DVSM · Offline render">
+              <video muted loop playsinline preload="none" poster="media/dvsm.jpg" src="media/dvsm.mp4" aria-label="A camera move around a dinosaur skeleton in a museum"></video>
+            </a>
+            <div>
+              <div class="meta">arXiv 2026</div>
+              <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM</a></h3>
+              <p>DVSM is a regression-based, decoder-only Transformer. It directly predicts pixel colors from input photos and a target camera pose, without generative sampling.</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://huggingface.co/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Model</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/neuralpbir.png">
+          </article>
+          <article>
+            <a class="scene" href="media/svraster.mp4" aria-label="Watch the SVRaster fly-through" aria-haspopup="dialog" data-title="SVRaster · Fly-through">
+              <video muted loop playsinline preload="none" poster="media/svraster.jpg" src="media/svraster.mp4" aria-label="A fly-through of a reconstructed bicycle and bench"></video>
+            </a>
+            <div>
+              <div class="meta">CVPR 2025</div>
+              <h3><a href="https://svraster.github.io/" target="_blank" rel="noopener noreferrer">SVRaster</a></h3>
+              <p>SVRaster offers an alternative to 3D Gaussian Splatting (3DGS). It rasterizes adaptive sparse voxels to render detailed radiance fields in real time.</p>
+              <div class="links">
+                <a href="https://svraster.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2412.04459" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/svraster" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Neural-PBIR Reconstruction of Shape, Material, and Illumination</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>*,
-                    <a href="https://guangyancai.me/" target="_blank">Guangyan Cai</a>*,
-                    <a href="https://sites.google.com/a/eng.ucsd.edu/zhengqinli" target="_blank">Zhengqin Li</a>,
-                    <a href="https://yank.ai/" target="_blank">Kai Yan</a>,
-                    <a href="https://holmes969.github.io/" target="_blank">Cheng Zhang</a>,
-                    <a href="https://www.linkedin.com/in/carl-s-marshall" target="_blank">Carl Marshall</a>,
-                    <a href="https://jbhuang0604.github.io/" target="_blank">Jia-Bin Huang</a>,
-                    <a href="https://www.shuangz.com/" target="_blank">Shuang Zhao</a>,
-                    <a href="http://flycooler.com/" target="_blank">Zhao Dong</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ICCV 2023</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Object Shape, Physically-based Material, Lighting</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2304.13445" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://neural-pbir.github.io/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                    <a href="https://github.com/facebookresearch/DigitalTwinCatalog" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                </p>
+          </article>
+        </div>
+      </section>
+      <section id="publications">
+        <div class="heading">
+          <h2>Publications</h2>
+          <label class="search">
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+            <input type="search" placeholder="Search papers" aria-label="Search by title, author, year or venue">
+          </label>
+        </div>
+        <p id="status" role="status"></p>
+        <div id="papers">
+          <article hidden>
+            <!-- Add a paper-preview image here to include OmegaMotion in the list. -->
+            <div>
+              <div class="meta">WACV 2027 <strong>Oral · Forthcoming</strong></div>
+              <h3><a href="https://wacv.thecvf.com/virtual/2027/poster/2548" target="_blank" rel="noopener noreferrer">OmegaMotion: Mining Multi-Level Geometric Priors from 3D Foundation Models for Video Motion Segmentation</a></h3>
+              <p>Jia-Hui Shen, <b>Cheng Sun</b>, Min-Hung Chen, Fu-En Yang, Yu-Lun Liu, Yen-Yu Lin</p>
+              <div class="links">
+                <a href="https://wacv.thecvf.com/virtual/2027/poster/2548" target="_blank" rel="noopener noreferrer">Program</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/HashNVD.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/ttb.mp4" aria-label="Preview TTB" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/ttb.jpg" alt="A garden table in the remotely rendered Hugging Face demo">
+            </button>
+            <div>
+              <div class="meta">NeurIPS 2026 <strong>Spotlight</strong></div>
+              <h3><a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models</a></h3>
+              <p>Chin-Yang Lin, Ryo Hachiuma, Jaesung Choe, Min-Hung Chen, Yu-Chiang Frank Wang, Yen-Yu Lin, Wei-Chen Chiu, Yu-Lun Liu, <b>Cheng Sun</b></p>
+              <div class="links">
+                <a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2611.17331" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://huggingface.co/spaces/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Demo</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Hashing Neural Video Decomposition with Multiplicative Residuals in Space-Time</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <span>Cheng-Hung Chan</span>,
-                    <span>Cheng-Yang Yuan</span>,
-                    <b>Cheng Sun</b>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ICCV 2023</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Video Editing, Test-time Training</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2309.14022" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/vllab/hashing-nvd" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://lightbulb12294.github.io/hashing-nvd/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/scal3r.mp4" aria-label="Preview Scal3R" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/scal3r.jpg" alt="Camera positions along a reconstructed street">
+            </button>
+            <div>
+              <div class="meta">ECCV 2026</div>
+              <h3><a href="https://arxiv.org/abs/2609.04201" target="_blank" rel="noopener noreferrer">Scal3R: Learning Efficient Multi-Relative Pose Query for Scalable Online 3D Reconstruction</a></h3>
+              <p>Chin-Yang Lin, Yang-Che Sun, <b>Cheng Sun</b>, Fu-En Yang, Min-Hung Chen, Yen-Yu Lin, Wei-Chen Chiu, Yu-Lun Liu</p>
+              <div class="links">
+                <a href="https://linjohnss.github.io/scal3r/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2609.04201" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/scal3r" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/imgeonet.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/g2lf.mp4" aria-label="Preview Light field displays" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/g2lf.jpg" alt="A bicycle rendered on a light field display">
+            </button>
+            <div>
+              <div class="meta">HPG 2026</div>
+              <h3><a href="https://research.nvidia.com/labs/amri/projects/g2lf/" target="_blank" rel="noopener noreferrer">Real-time 3D Visualization of Radiance Fields on Light Field Displays</a></h3>
+              <p>Jonghyun Kim*, <b>Cheng Sun</b>*, Michael Stengel*, Matthew Chan, Andrew Russell, Jaehyun Jung, Wil Braithwaite, David Luebke, Shalini De Mello</p>
+              <div class="links">
+                <a href="https://research.nvidia.com/labs/amri/projects/g2lf/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2508.18540" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/g2lf" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>ImGeoNet: Image-induced Geometry-aware Voxel Representation for Multi-view 3D Object Detection</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://ttaoretw.github.io/" target="_blank">Tao Tu</a>, <a href="https://www.linkedin.com/in/shunpo?original_referer=https%3A%2F%2Fttaoretw.github.io%2F" target="_blank">Shun-Po Chuang</a>, <a href="https://yulunalexliu.github.io/" target="_blank">Yu-Lun Liu</a>, <b>Cheng Sun</b>, <span>Ke Zhang</span>, <span>Donna Roy</span>, <span>Cheng-Hao Kuo</span>, <a href="https://aliensunmin.github.io/" target="_blank">Min Sun</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ICCV 2023</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Point Cloud, Object Detection, 2D-3D Fusion</span>
-                </p>
-                <p role="links">
-                    <a href="https://ttaoretw.github.io/imgeonet/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/dvsm.mp4" aria-label="Preview DVSM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/dvsm.jpg" alt="A dinosaur skeleton viewed from different angles">
+            </button>
+            <div>
+              <div class="meta">arXiv 2026</div>
+              <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM: Decoder-only View Synthesis Model Done Right</a></h3>
+              <p><b>Cheng Sun</b>, Jaesung Choe, Min-Hung Chen, Ryo Hachiuma, Yu-Chiang Frank Wang</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://huggingface.co/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Model</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/MorphFlow.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/openvoxel.mp4" aria-label="Preview OpenVoxel" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/openvoxel.jpg" alt="Selected voxels in a 3D scene of a ramen bowl">
+            </button>
+            <div>
+              <div class="meta">CVPR 2026</div>
+              <h3><a href="https://peterjohnsonhuang.github.io/openvoxel-pages/" target="_blank" rel="noopener noreferrer">OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding</a></h3>
+              <p>Sheng-Yu Huang, Jaesung Choe, Yu-Chiang Frank Wang, <b>Cheng Sun</b></p>
+              <div class="links">
+                <a href="https://peterjohnsonhuang.github.io/openvoxel-pages/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2601.09575" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/OpenVoxel" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Multiview Regenerative Morphing with Dual Flows</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://jimtsai23.github.io/" target="_blank">Chih-Jung Tsai</a>, <b>Cheng Sun</b>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ECCV 2022</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">3D Morphing, Grid-based NeRF</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2208.01287" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/jimtsai23/MorphFlow" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://jimtsai23.github.io/morphflow/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/mv-sam.mp4" aria-label="Preview MV-SAM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/mv-sam.jpg" alt="A monitor segmented across multiple views">
+            </button>
+            <div>
+              <div class="meta">arXiv 2026</div>
+              <h3><a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">MV-SAM: Multi-view Promptable Segmentation using Pointmap Guidance</a></h3>
+              <p>Yoonwoo Jeong, <b>Cheng Sun</b>, Yu-Chiang Frank Wang, Minsu Cho, Jaesung Choe</p>
+              <div class="links">
+                <a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2601.17866" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/EfficientSparseCNN.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/3am.mp4" aria-label="Preview 3AM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/3am.jpg" alt="A desk mask tracked as the camera moves">
+            </button>
+            <div>
+              <div class="meta">arXiv 2026</div>
+              <h3><a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">3AM: 3egment Anything with Geometric Consistency in Videos</a></h3>
+              <p>Yang-Che Sun, <b>Cheng Sun</b>, Chin-Yang Lin, Fu-En Yang, Min-Hung Chen, Yen-Yu Lin, Yu-Lun Liu</p>
+              <div class="links">
+                <a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2601.08831" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Data Efficient 3D Learner via Knowledge Transferred from 2D Model</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <span>Ping-Chung Yu</span>, <b>Cheng Sun</b>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ECCV 2022</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Point Cloud, Semantic Segmentation, Pre-training, Semi-supervised Learning</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2203.08479" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/bryanyu1997/Data-Efficient-3D-Learner" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/play4d.mp4" aria-label="Preview Play4D" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/play4d.jpg" alt="An interactive boxing scene in virtual reality">
+            </button>
+            <div>
+              <div class="meta">SIGGRAPH Asia 2025 <strong>Emerging Technologies</strong></div>
+              <h3><a href="https://research.nvidia.com/labs/amri/projects/play4d/" target="_blank" rel="noopener noreferrer">Play4D: Accelerated and Interactive Free-viewpoint Video Streaming for Virtual Reality and Light Field Displays</a></h3>
+              <p>Jonghyun Kim, Michael Stengel, Amrita Mazumdar, Tianye Li, <b>Cheng Sun</b>, David Luebke, Shalini De Mello</p>
+              <div class="links">
+                <a href="https://research.nvidia.com/labs/amri/projects/play4d/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://research.nvidia.com/labs/amri/projects/play4d/media/pdf/play4d.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned highlight">
-            <div role="left">
-                <img src="imgs/DirectVoxGO.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/longsplat.mp4" aria-label="Preview LongSplat" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/longsplat.jpg" alt="A reconstructed path through a campus">
+            </button>
+            <div>
+              <div class="meta">ICCV 2025</div>
+              <h3><a href="https://linjohnss.github.io/longsplat/" target="_blank" rel="noopener noreferrer">LongSplat: Robust Unposed 3D Gaussian Splatting for Casual Long Videos</a></h3>
+              <p>Chin-Yang Lin, <b>Cheng Sun</b>, Fred Yang, Min-Hung Chen, Yen-Yu Lin, Yu-Lun Liu</p>
+              <div class="links">
+                <a href="https://linjohnss.github.io/longsplat/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2508.14041" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/LongSplat" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Direct Voxel Grid Optimization: Super-fast Convergence for Radiance Fields Reconstruction</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">CVPR 2022 (oral)</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Grid-based NeRF</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2111.11215" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://arxiv.org/abs/2206.05085" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper v2]
-                    </a>
-                    <a href="https://github.com/sunset1995/DirectVoxGO" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://sunset1995.github.io/dvgo/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                    <a href="https://youtu.be/gLmujfjRVGw" target="_blank">
-                        <i class="fa fa-play-circle" aria-hidden="true"></i>
-                        [Video]
-                    </a>
-                </p>
-                <p role="others">
-                    It's one of the first method to speedup NeRF optimization using grid-based models. NeRF takes 20+ hours to optimize a scene while our v2 takes only 5 minutes with comparable quality.
-                </p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="media/papers/sameo.webp" alt="Masks for the visible and occluded parts of objects">
+            <div>
+              <div class="meta">CVPR 2025</div>
+              <h3><a href="https://arxiv.org/abs/2503.06261" target="_blank" rel="noopener noreferrer">Segment Anything, Even Occluded</a></h3>
+              <p>Weien Tai, Yu-Lin Shih, <b>Cheng Sun</b>, Yu-Chiang Frank Wang, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://weient.github.io/sameo.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2503.06261" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/S_and_F.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/frugalnerf.mp4" aria-label="Preview FrugalNeRF" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/frugalnerf.jpg" alt="A triceratops skull rendered from sparse views">
+            </button>
+            <div>
+              <div class="meta">CVPR 2025</div>
+              <h3><a href="https://linjohnss.github.io/frugalnerf/" target="_blank" rel="noopener noreferrer">FrugalNeRF: Fast Convergence for Extreme Few-shot Novel View Synthesis without Learned Priors</a></h3>
+              <p>Chin-Yang Lin, Chung-Ho Wu, Changhan Yeh, Shih Han Yen, <b>Cheng Sun</b>, Yu-Lun Liu</p>
+              <div class="links">
+                <a href="https://linjohnss.github.io/frugalnerf/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2410.16271" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/linjohnss/FrugalNeRF" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Specialize and Fuse: Pyramid Output Representation for Semantic Segmentation</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://chiweihsiao.github.io/" target="_blank">Chi-Wei Hsiao</a>*, <b>Cheng Sun</b>*, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">ICCV 2021</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Semantic Segmentation</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2108.01866" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/svraster.mp4" aria-label="Preview SVRaster" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/svraster.jpg" alt="A bicycle and bench rendered from sparse voxels">
+            </button>
+            <div>
+              <div class="meta">CVPR 2025 <strong>SVRaster</strong></div>
+              <h3><a href="https://svraster.github.io/" target="_blank" rel="noopener noreferrer">Sparse Voxels Rasterization: Real-time High-fidelity Radiance Field Rendering</a></h3>
+              <p><b>Cheng Sun</b>, Jaesung Choe, Charles Loop, Wei-Chiu Ma, Yu-Chiang Frank Wang</p>
+              <div class="links">
+                <a href="https://svraster.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2412.04459" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/svraster" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/HoHoNet.png">
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="media/papers/boformer-pipeline.webp" alt="BOFormer model pipeline showing the policy and target Transformers">
+            <div>
+              <div class="meta">ICLR 2025</div>
+              <h3><a href="https://hungyuheng.github.io/BOFormer/" target="_blank" rel="noopener noreferrer">BOFormer: Learning to Solve Multi-Objective Bayesian Optimization via Non-Markovian RL</a></h3>
+              <p>Yu Heng Hung, Kai-Jie Lin, Yu-Heng Lin, Chien-Yi Wang, <b>Cheng Sun</b>, Ping-Chun Hsieh</p>
+              <div class="links">
+                <a href="https://hungyuheng.github.io/BOFormer/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/dd10067ae600846d3cac9982064a128c-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div role="right">
-                <header>HoHoNet: 360 Indoor Holistic Understanding with Latent Horizontal Features</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">CVPR 2021</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">360 Panorama, Semantic Segmentation, Depth, Room layout</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2011.11498" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/sunset1995/HoHoNet" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://sunset1995.github.io/HoHoNet/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                    <a href="https://www.youtube.com/watch?v=xXtRaRKmMpA" target="_blank">
-                        <i class="fa fa-play-circle" aria-hidden="true"></i>
-                        [Video]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="media/papers/sam4mllm.webp" alt="How SAM4MLLM uses language prompts to predict masks">
+            <div>
+              <div class="meta">ECCV 2024</div>
+              <h3><a href="https://arxiv.org/abs/2409.10542" target="_blank" rel="noopener noreferrer">SAM4MLLM: Enhance Multi-Modal Large Language Model for Referring Expression Segmentation</a></h3>
+              <p>Yi-Chia Chen, Wei-Hua Li, <b>Cheng Sun</b>, Yu-Chiang Frank Wang, Chu-Song Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2409.10542" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/AI-Application-and-Integration-Lab/SAM4MLLM" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/plane360.png">
+          </article>
+          <article>
+            <button class="paper-preview fit" type="button" data-video="media/papers/neural-pbir.mp4" aria-label="Preview Neural-PBIR" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/neural-pbir.jpg" alt="A pumpkin reconstructed with material and lighting estimates">
+            </button>
+            <div>
+              <div class="meta">ICCV 2023</div>
+              <h3><a href="https://neural-pbir.github.io/" target="_blank" rel="noopener noreferrer">Neural-PBIR Reconstruction of Shape, Material, and Illumination</a></h3>
+              <p><b>Cheng Sun</b>*, Guangyan Cai*, Zhengqin Li, Kai Yan, Cheng Zhang, Carl Marshall, Jia-Bin Huang, Shuang Zhao, Zhao Dong</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2304.13445" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://neural-pbir.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://github.com/facebookresearch/DigitalTwinCatalog" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Indoor Panorama Planar 3D Reconstruction via Divide and Conquer</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>, <a href="https://chiweihsiao.github.io/" target="_blank">Chi-Wei Hsiao</a>, <a href="https://albert100121.github.io/", target="_blank">Ning-Hsu Wang</a>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">CVPR 2021 (oral)</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">360 Panorama, Planes Detection, New Dataset</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/2106.14166" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/sunset1995/PanoPlane360" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://www.youtube.com/watch?v=2uvP0V1oGRo" target="_blank">
-                        <i class="fa fa-play-circle" aria-hidden="true"></i>
-                        [Video]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/hashing-nvd.mp4" aria-label="Preview Hashing neural video decomposition" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/hashing-nvd.jpg" alt="An edited video of a mirror ball under changing lighting">
+            </button>
+            <div>
+              <div class="meta">ICCV 2023</div>
+              <h3><a href="https://lightbulb12294.github.io/hashing-nvd/" target="_blank" rel="noopener noreferrer">Hashing Neural Video Decomposition with Multiplicative Residuals in Space-Time</a></h3>
+              <p>Cheng-Hung Chan, Cheng-Yang Yuan, <b>Cheng Sun</b>, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2309.14022" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/vllab/hashing-nvd" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://lightbulb12294.github.io/hashing-nvd/" target="_blank" rel="noopener noreferrer">Project</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/MICCAI2021.png">
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/imgeonet.png" alt="3D object detection in a reconstructed room">
+            <div>
+              <div class="meta">ICCV 2023</div>
+              <h3><a href="https://arxiv.org/abs/2308.09098" target="_blank" rel="noopener noreferrer">ImGeoNet: Image-induced Geometry-aware Voxel Representation for Multi-view 3D Object Detection</a></h3>
+              <p>Tao Tu, Shun-Po Chuang, Yu-Lun Liu, <b>Cheng Sun</b>, Ke Zhang, Donna Roy, Cheng-Hao Kuo, Min Sun</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2308.09098" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/ttaoREtw/ImGeoNet" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Leveraging Auxiliary Information from EMR for Weakly Supervised Pulmonary Nodule Detection</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <span>Hao-Hsiang Yang</span>, <a href="https://fuenwang.ml/" target="_blank">Fu-En Wang</a>, <b>Cheng Sun</b>, <span>Kuan-Chih Huang</span>, <span>Hung-Wei Chen</span>, <span>Yi Chen</span>, <span>Hung-Chih Chen</span>, <span>Chun-Yu Liao</span>, <span>Shih-Hsuan Kao</span>, <a href="http://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank">Yu-Chiang Frank Wang</a>, <span>Chou-Jin Lan</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">MICCAI 2021</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">MRI, 3D Detection, Weakly-supervised Learning</span>
-                </p>
-                <p role="links">
-                    <a href="https://miccai2021.org/openaccess/paperlinks/2021/09/01/289-Paper0088.html" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/MorphFlow.png" alt="Morphing sequences between different 3D objects">
+            <div>
+              <div class="meta">ECCV 2022</div>
+              <h3><a href="https://arxiv.org/abs/2208.01287" target="_blank" rel="noopener noreferrer">Multiview Regenerative Morphing with Dual Flows</a></h3>
+              <p>Chih-Jung Tsai, <b>Cheng Sun</b>, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2208.01287" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/jimtsai23/MorphFlow" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/WACV2020.jpg">
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/EfficientSparseCNN.png" alt="Transferring knowledge from images to point clouds">
+            <div>
+              <div class="meta">ECCV 2022</div>
+              <h3><a href="https://arxiv.org/abs/2203.08479" target="_blank" rel="noopener noreferrer">Data Efficient 3D Learner via Knowledge Transferred from 2D Model</a></h3>
+              <p>Ping-Chung Yu, <b>Cheng Sun</b>, Min Sun</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2203.08479" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/bryanyu1997/Data-Efficient-3D-Learner" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
             </div>
-            <div role="right">
-                <header>360-Indoor: Towards Learning Real-World Objects in 360° Indoor Equirectangular Images</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://shihhanchou.github.io" target="_blank">Shih-Han Chou</a>, <b>Cheng Sun</b>, <span>Wen-Yen Chang</span>, <span>Wan-Ting Hsu</span>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://jianlong-fu.github.io" target="_blank">Jianlong Fu</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">WACV 2020</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">360 Panorama, Object Detection, New Dataset</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/1910.01712" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://forms.gle/qvNBFHyKX75bThtQA" target="_blank">
-                        <i class="fa fa-database" aria-hidden="true"></i>
-                        [Dataset]
-                    </a>
-                    <a href="http://aliensunmin.github.io/project/360-dataset/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview fit" type="button" data-video="media/papers/dvgo.mp4" aria-label="Preview DirectVoxGO" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/dvgo.jpg" alt="A rotating toy bulldozer rendered from a voxel grid">
+            </button>
+            <div>
+              <div class="meta">CVPR 2022 <strong>Oral · DirectVoxGO</strong></div>
+              <h3><a href="https://sunset1995.github.io/dvgo/" target="_blank" rel="noopener noreferrer">Direct Voxel Grid Optimization: Super-fast Convergence for Radiance Fields Reconstruction</a></h3>
+              <p><b>Cheng Sun</b>, Min Sun, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2111.11215" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://arxiv.org/abs/2206.05085" target="_blank" rel="noopener noreferrer">Paper v2</a>
+                <a href="https://github.com/sunset1995/DirectVoxGO" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://sunset1995.github.io/dvgo/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://www.youtube.com/watch?v=gLmujfjRVGw" target="_blank" rel="noopener noreferrer">Video</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/Flat2Layout.png">
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/S_and_F.png" alt="Semantic segmentation using a pyramid of outputs">
+            <div>
+              <div class="meta">ICCV 2021</div>
+              <h3><a href="https://arxiv.org/abs/2108.01866" target="_blank" rel="noopener noreferrer">Specialize and Fuse: Pyramid Output Representation for Semantic Segmentation</a></h3>
+              <p>Chi-Wei Hsiao*, <b>Cheng Sun</b>*, Hwann-Tzong Chen, Min Sun</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2108.01866" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-            <div role="right">
-                <header>Flat2Layout: Flat Representation for Estimating Layout of General Room Types</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://chiweihsiao.github.io/" target="_blank">Chi-Wei Hsiao</a>, <b>Cheng Sun</b>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Room Layout</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/1905.12571" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/hohonet.mp4" aria-label="Preview HoHoNet" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/hohonet.jpg" alt="A room panorama with semantic masks">
+            </button>
+            <div>
+              <div class="meta">CVPR 2021</div>
+              <h3><a href="https://sunset1995.github.io/HoHoNet/" target="_blank" rel="noopener noreferrer">HoHoNet: 360 Indoor Holistic Understanding with Latent Horizontal Features</a></h3>
+              <p><b>Cheng Sun</b>, Min Sun, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2011.11498" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/sunset1995/HoHoNet" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://sunset1995.github.io/HoHoNet/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://www.youtube.com/watch?v=xXtRaRKmMpA" target="_blank" rel="noopener noreferrer">Video</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned highlight">
-            <div role="left">
-                <img src="imgs/HorizonNet.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/panoplane.mp4" aria-label="Preview Indoor panorama planar reconstruction" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/panoplane.jpg" alt="A kitchen panorama with horizontal and vertical plane masks">
+            </button>
+            <div>
+              <div class="meta">CVPR 2021 <strong>Oral</strong></div>
+              <h3><a href="https://arxiv.org/abs/2106.14166" target="_blank" rel="noopener noreferrer">Indoor Panorama Planar 3D Reconstruction via Divide and Conquer</a></h3>
+              <p><b>Cheng Sun</b>, Chi-Wei Hsiao, Ning-Hsu Wang, Min Sun, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2106.14166" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/sunset1995/PanoPlane360" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://www.youtube.com/watch?v=2uvP0V1oGRo" target="_blank" rel="noopener noreferrer">Video</a>
+              </div>
             </div>
-            <div role="right">
-                <header>HorizonNet: Learning Room Layout with 1D Representation and Pano Stretch Data Augmentation</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <b>Cheng Sun</b>, <a href="https://chiweihsiao.github.io/" target="_blank">Chi-Wei Hsiao</a>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>, <a href="https://htchen.github.io/" target="_blank">Hwann-Tzong Chen</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">
-                    CVPR 2019</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">360 Panorama, Room layout, Data Augmentation</span>
-                </p>
-                <p role="links">
-                    <a href="https://arxiv.org/abs/1901.03861" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                    <a href="https://github.com/sunset1995/HorizonNet" target="_blank">
-                        <i class="fa fa-github" aria-hidden="true"></i>
-                        [Code]
-                    </a>
-                    <a href="https://sunset1995.github.io/HorizonNet/" target="_blank">
-                        <i class="fa fa-window-maximize" aria-hidden="true"></i>
-                        [Project Page]
-                    </a>
-                </p>
-                <p role="others">
-                    <!-- Invited spotlight presentation at <a href="https://3dscenegen.github.io/#intro">3D Scene Generation Workshop</a>.
-                    <br>
-                    Invited student presentation at <a href="http://aliensunmin.github.io/aii_workshop/3rd/">Augmented Intelligence and Interaction (AII) Workshop</a>. -->
-                    We introduced a novel 360 room layout parameterization, which is now  widely adopted in this task. It won the 1st place in <a href="https://holistic-3d.github.io/eccv20/index.html#schedule">ECCV 2020 Holistic 3D Vision Challenge</a>. It was also adopted as the strong baseline in Kujiale's <a href="https://arxiv.org/abs/1908.00222" target="_blank">Structure3D</a> and Zillow's <a href="https://openaccess.thecvf.com/content/CVPR2021/html/Cruz_Zillow_Indoor_Dataset_Annotated_Floor_Plans_With_360deg_Panoramas_and_CVPR_2021_paper.html" target="_blank">ZInD</a> official benchmarks.
-                </p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/MICCAI2021.png" alt="Combining medical records and scan features to detect pulmonary nodules">
+            <div>
+              <div class="meta">MICCAI 2021</div>
+              <h3><a href="https://miccai2021.org/openaccess/paperlinks/2021/09/01/289-Paper0088.html" target="_blank" rel="noopener noreferrer">Leveraging Auxiliary Information from EMR for Weakly Supervised Pulmonary Nodule Detection</a></h3>
+              <p>Hao-Hsiang Yang, Fu-En Wang, <b>Cheng Sun</b>, Kuan-Chih Huang, Hung-Wei Chen, Yi Chen, Hung-Chih Chen, Chun-Yu Liao, Shih-Hsuan Kao, Yu-Chiang Frank Wang, Chou-Jin Lan</p>
+              <div class="links">
+                <a href="https://miccai2021.org/openaccess/paperlinks/2021/09/01/289-Paper0088.html" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-
-        <article role="publication" class="pub_nonpinned">
-            <div role="left">
-                <img src="imgs/DLWV2.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/indoor360.mp4" aria-label="Preview 360-Indoor" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/indoor360.jpg" alt="Indoor panorama with labeled 3D bounding boxes">
+            </button>
+            <div>
+              <div class="meta">WACV 2020</div>
+              <h3><a href="https://aliensunmin.github.io/project/360-dataset/" target="_blank" rel="noopener noreferrer">360-Indoor: Towards Learning Real-World Objects in 360° Indoor Equirectangular Images</a></h3>
+              <p>Shih-Han Chou, <b>Cheng Sun</b>, Wen-Yen Chang, Wan-Ting Hsu, Min Sun, Jianlong Fu</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/1910.01712" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://aliensunmin.github.io/project/360-dataset/#dataset" target="_blank" rel="noopener noreferrer">Dataset</a>
+                <a href="https://aliensunmin.github.io/project/360-dataset/" target="_blank" rel="noopener noreferrer">Project</a>
+              </div>
             </div>
-            <div role="right">
-                <header>DLWV2: a Deep Learning-based Wearable Vision-system with Vibrotactile-feedback for Visually Impaired People to Reach Objects</header>
-                <p role="sub-title">
-                    <i class="fa fa-users"></i>
-                    <a href="https://shihmengli.github.io/" target="_blank">Meng-Li Shih</a>, <a href="https://chenyichun.github.io/" target="_blank">Yi-Chun Chen</a>, <a href="https://www.linkedin.com/in/joey-dong/" target="_bl">Chia-Yu Tung</a>, <b>Cheng Sun</b>, <a href="https://emc2k21mv2.wixsite.com/mysitehenry" target="_blank">Ching-Ju Cheng</a>, <a href="https://people.cs.nctu.edu.tw/~liweichan/" target="_blank">Liwei Chan</a>, <span>Srenivas Varadarajan</span>, <a href="http://aliensunmin.github.io/" target="_blank">Min Sun</a>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-book"></i>
-                    <span class="conference">
-                    IROS 2018</span>
-                </p>
-                <p role="sub-title">
-                    <i class="fa fa-tags"></i>
-                    <span class="conference">Object Detection, HCI</span>
-                </p>
-                <p role="links">
-                    <a href="http://comoros.cs.columbia.edu:8080/IROS_2018_proceedings/media/files/0662.pdf" target="_blank">
-                        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-                        [Paper]
-                    </a>
-                </p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/Flat2Layout.png" alt="Room photos and their estimated 3D layouts">
+            <div>
+              <div class="meta">arXiv 2019</div>
+              <h3><a href="https://arxiv.org/abs/1905.12571" target="_blank" rel="noopener noreferrer">Flat2Layout: Flat Representation for Estimating Layout of General Room Types</a></h3>
+              <p>Chi-Wei Hsiao, <b>Cheng Sun</b>, Min Sun, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/1905.12571" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <hr class="small_hr">
-        <!-- Publicaction section above -->
-
-        <!-- Experience section below -->
-        <!-- <h2>Education</h2>
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/nthu.png">
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/horizonnet.mp4" aria-label="Preview HorizonNet" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/horizonnet.jpg" alt="Room boundaries predicted on a panorama">
+            </button>
+            <div>
+              <div class="meta">CVPR 2019</div>
+              <h3><a href="https://sunset1995.github.io/HorizonNet/" target="_blank" rel="noopener noreferrer">HorizonNet: Learning Room Layout with 1D Representation and Pano Stretch Data Augmentation</a></h3>
+              <p><b>Cheng Sun</b>, Chi-Wei Hsiao, Min Sun, Hwann-Tzong Chen</p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/1901.03861" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/sunset1995/HorizonNet" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://sunset1995.github.io/HorizonNet/" target="_blank" rel="noopener noreferrer">Project</a>
+              </div>
             </div>
-            <div role="right">
-                <header>PhD, EECS, <a href="http://nthu-en.web.nthu.edu.tw/" target="_blank">National Tsing Hua University</a></header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Sep 2018 - Aug 2023
-                </p>
-                <p role="content">GPA – 4.28 / 4.3</p>
-                <p role="content">Advisors: <a href="https://htchen.github.io/" target="_blank">Prof. Hwann-Tzong Chen</a> (at VLLab) and <a href="http://aliensunmin.github.io/" target="_blank">Prof. Min Sun</a> (at VSLab).</p>
-                <p role="others">I transformed it from an MS program to a Ph.D. program in Aug 2020.</p>
+          </article>
+          <article>
+            <img class="paper-preview fit" loading="lazy" decoding="async" src="imgs/DLWV2.png" alt="Object detection and vibrotactile guidance system">
+            <div>
+              <div class="meta">IROS 2018</div>
+              <h3><a href="https://chenyichun.github.io/pdfs/dlwv2.pdf" target="_blank" rel="noopener noreferrer">DLWV2: a Deep Learning-based Wearable Vision-system with Vibrotactile-feedback for Visually Impaired People to Reach Objects</a></h3>
+              <p>Meng-Li Shih, Yi-Chun Chen, Chia-Yu Tung, <b>Cheng Sun</b>, Ching-Ju Cheng, Liwei Chan, Srenivas Varadarajan, Min Sun</p>
+              <div class="links">
+                <a href="https://chenyichun.github.io/pdfs/dlwv2.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
             </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/nctu.png">
-            </div>
-            <div role="right">
-                <header>BS, CS, <a href="http://www.nctu.edu.tw/en" target="_blank">National Chiao Tung University</a></header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Sep 2014 - Feb 2018
-                </p>
-                <p role="content">GPA – 3.87 / 4.0</p>
-                <p role="others">It is now called National Yang Ming Chiao Tung University.</p>
-            </div>
-        </article>
-
-
-        <h2>Experience</h2>
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/Nvidia_logo.svg" style="padding: 0.3em 0.3em 0.3em 1em">
-            </div>
-            <div role="right">
-                <header>Research Scientist, Nvidia Research Taiwan team</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Sep 2023 - Now
-                </p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/PhiTauPhi.png" style="width: 60%">
-            </div>
-            <div role="right">
-                <header>Phi Tau Phi Scholastic Honor Society Honorary Membership</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Apr 2023
-                </p>
-                <p role="others">Awarded to students with outstanding academic performance.</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/aeolus.png">
-            </div>
-            <div role="right">
-                <header>Computer Vision Research Intern, Aeolus Robotics</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Feb 2023 - Aug 2023
-                </p>
-                <p role="others">Indoor 3D reconstruction from robot sensor / Generic 3D semantic and instance segmentation</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/meta_logo.svg">
-            </div>
-            <div role="right">
-                <header>Research Scientist Intern, Meta Reality Labs</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    June 2022 - Dec 2022
-                </p>
-                <p role="others">Object 3D reconstruction from RGB video / Physically-based material estimation / Lighting estimation</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/google.svg">
-            </div>
-            <div role="right">
-                <header>Google Conference Scholarship</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    May 2022
-                </p>
-                <p role="others">Thanks google for my trip from Taiwan to New Orleans.</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/AICS_logo_color.png">
-            </div>
-            <div role="right">
-                <header>Ph.D. Scholarship, ASUS Intelligent Cloud Services (AICS)</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Sep 2020 - Apr 2022
-                </p>
-                <p role="others">Awarded to phd students with outstanding research ability.</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/appier.svg">
-            </div>
-            <div role="right">
-                <header>Research Scientist Intern, Appier</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Dec 2019 - Feb 2020
-                </p>
-                <p role="others">Tabular data / Clickthrough rate estimation.</p>
-            </div>
-        </article>
-
-        <article role="experience">
-            <div role="left">
-                <img src="imgs/novatek.png">
-            </div>
-            <div role="right">
-                <header>M.S. Scholarship, Novatek</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    Aug 2019 - July 2020
-                </p>
-                <p role="others">Awarded to master students with outstanding research ability.</p>
-            </div>
-        </article> -->
-
-        <!-- <article role="experience">
-            <div role="left">
-                <img src="imgs/sinica.png">
-            </div>
-            <div role="right">
-                <header>Summer Intern, SINICA</header>
-                <p role="sub-title">
-                    <i class="fa fa-calendar"></i>
-                    2017 July - 2017 August
-                </p>
-            </div>
-        </article> -->
-
-        <!-- <article role="experience" id="opensource_conf">
-            <div role="left">
-                <img src="imgs/opensource_conf.png">
-            </div>
-            <div role="right">
-                <header>Taiwan Open Source Conference Frontend Engineer Volunteer</header>
-                <p role="sub-title">
-                        <i class="fa fa-calendar"></i>
-                        2015 July - 2017 March
-                </p>
-                <p role="content">Implement website for <a href="https://sitcon.camp/2015/" target="_blank">SITCON CAMP 2015</a>, <a href="http://sitcon.org/2016/" target="_blank">SITCON 2016</a>, <a href="http://sitcon.org/2017/" target="_blank">SITCON 2017</a> and <a href="http://coscup.org/2016/" target="_blank">COSCUP 2016</a>.</p>
-            </div>
-        </article> -->
-        <!-- Experience section above -->
-
-
-        <!-- Projects section below -->
-        <!--
-        <h2>Side Projects</h2>
-        <section role="project-group">
-        <section role="project">
-            <article>
-                <header><a href="https://github.com/sunset1995/pytorch-layoutnet" target="_blank">pytorch-layoutnet</a></header>
-                <ul>
-                    <li>Third party implementation of "<a href="https://arxiv.org/abs/1803.08999">LayoutNet: Reconstructing the 3D Room Layout from a Single RGB Image</a>" by Chuhang Zou, Alex Colburn, Qi Shan, Derek Hoiem. CVPR 2018</li>
-                    <li>Convert 800+ lines of MATLAB 360 image preprocessing code into pure python w/ numpy implmentation.</li>
-                    <li>Improve quantitative and speed performance by gradient ascent post optimization</li>
-                </ul>
-            </article>
-            <article>
-                <header><a href="https://github.com/sunset1995/CVFX-HW5" target="_blank">Few multi-view 3D visual effects</a></header>
-                <ul>
-                    <li>Build upon saliency estimation and SIFT features</li>
-                    <li>Motion Parallax, Stop Motion, Live Photo</li>
-                </ul>
-            </article>
-        </section>
-        <section role="project" class="right2col">
-            <article>
-                <header><a href="https://github.com/sunset1995/py360convert" target="_blank">py360convert</a></header>
-                <ul>
-                    <li>Pure python w/ numpy/scipy implmentation</li>
-                    <li>Convertion between equirectangular and cubemap</li>
-                    <li>Convertion from equirectangular to perspective view</li>
-                </ul>
-            </article>
-            <article>
-                <header><a href="https://github.com/sunset1995/YA-SAT" target="_blank">Yet another SAT solver</a></header>
-                <ul>
-                    <li>2000+ lines C/C++ code</li>
-                    <li>Features - Iterative DPLL, 2 Literal Watching, Nonchronological Backtracking, Learnt Clause Minimization...</li>
-                </ul>
-            </article>
-        </section>
-        </section>
-        -->
-        <!-- Projects section above -->
-
-        <!-- Miscellaneous section below -->
-        <!-- <h2>Miscellaneous</h2>
-        <article>
-            <p>I wanted to be a frontend engineer when I was a B.S. student, so I joined the open-source community in Taiwan and volunteered to create event websites. Here are some event main pages I implement with the design team: <a href="https://sitcon.camp/2015/" target="_blank">SITCON CAMP 2015</a>, <a href="http://sitcon.org/2016/" target="_blank">SITCON 2016</a>, <a href="http://coscup.org/2016/" target="_blank">COSCUP 2016</a>, and <a href="http://sitcon.org/2017/" target="_blank">SITCON 2017</a>.</p>
-        </article>
-        <br>
-        <article>
-            <p>I played ACM International Collegiate Programming Contest (<strong>ACM-ICPC</strong>) and competitive programming when I was undergrade. The competitors are asked to solve 5 to 13 problems in 3 to 5 hours using algorithm, data structure, math and their problem solving skill. Our team use C/C++ and achieved <strong>8th place in 2016 Taiwan regional</strong> and <strong>9th Place in 2016 Korean Regional</strong>. Feel free to add me as <a href="https://codeforces.com/profile/sunset1995">codeforces friend</a>.</p>
-        </article>
-        <br>
-        <article>
-            <p>I was enthusiastic about <strong>GO game</strong> and played until senior high school, achieving <strong>amateur 2 <i>dan</i></strong> in Taiwan. I sometimes play with online AI now. Feel free to add me as <a href="https://online-go.com/user/view/1152028">OGS friend</a>.</p>
-        </article> -->
-        <!-- Miscellaneous section above -->
-
-        <!-- <footer>&copy; 2018-2024 Cheng Sun. Hosted on <a href="https://pages.github.com/" target="_blank">github page</a>.</footer> -->
-        <footer>End of page.</footer>
+          </article>
+        </div>
+        <p class="note">* Equal contribution</p>
+        <button id="expand" type="button" aria-controls="papers" aria-expanded="false">Show all publications</button>
+      </section>
+      <section id="software">
+        <div class="heading"><h2>Open source</h2></div>
+        <div class="software">
+          <a href="https://github.com/sunset1995/torch_efficient_distloss" target="_blank" rel="noopener noreferrer"><h3>torch_efficient_distloss</h3><p>Compute distortion loss for volume rendering in linear time with PyTorch.</p></a>
+          <a href="https://github.com/sunset1995/py360convert" target="_blank" rel="noopener noreferrer"><h3>py360convert</h3><p>Convert between panoramas, cube maps, and perspective views in Python.</p></a>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="heading"><h2>Experience</h2></div>
+        <dl>
+          <div><dt>2023 – Present</dt><dd><b>NVIDIA Research</b>Research Scientist · Taipei</dd></div>
+          <div><dt>2022</dt><dd><b>Meta Reality Labs</b>Research Scientist Intern · Redmond</dd></div>
+          <div><dt>2018 – 2023</dt><dd><b>National Tsing Hua University</b>Ph.D., Institute of Information Systems and Applications · Hsinchu</dd></div>
+        </dl>
+      </section>
+      <footer><a href="mailto:chengsun@gapp.nthu.edu.tw">chengsun@gapp.nthu.edu.tw</a>
+                <a href="#top">Back to top ↑</a></footer>
     </main>
-
+  </div>
+  <dialog id="viewer" aria-labelledby="viewer-title" aria-describedby="viewer-caption">
+    <form method="dialog">
+      <h2 id="viewer-title"></h2>
+      <button autofocus>Close ×</button>
+    </form>
+    <p id="viewer-caption" hidden></p>
+    <video controls playsinline muted loop></video>
+  </dialog>
 </body>
 </html>

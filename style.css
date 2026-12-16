@@ -1,115 +1,154 @@
-* {
-    box-sizing: border-box;
+:root {
+  --bg: #faf9f5;
+  --ink: #24231f;
+  --sub: #5e5b54;
+  --line: #d8d5cb;
+  --accent: #aa3d1b;
+  --display: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font: 16px/1.55 var(--sans);
+  background: var(--bg);
+  color: var(--ink);
+  scroll-padding-top: 18px;
 }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, h3, p, dl, dd { margin: 0 }
+a { color: inherit; text-decoration: none }
+a:hover, button:hover { color: var(--accent) }
+a:hover { text-decoration: underline; text-underline-offset: .22em }
+button, input { color: inherit; font: inherit; background: none; border: none; padding: 0 }
+button { cursor: pointer }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+.note { color: var(--sub); font-size: .8rem; margin-top: 12px }
+.skip { z-index: 3; position: absolute; left: 8px; top: -100px; background: var(--bg); padding: 8px }
+.skip:focus { top: 8px }
+.page { width: min(1080px, 88%); margin: auto; padding-bottom: 36px }
+header, nav, .contacts, .links, .heading, footer { display: flex; align-items: center }
+header, .heading, footer { justify-content: space-between }
+header { padding: 25px 0; border-bottom: 1px solid var(--line) }
+.mark { display: flex; color: var(--accent) }
+nav { font-weight: 500; gap: clamp(16px,3vw,38px); font-size: .9rem }
+.bio { display: flex; justify-content: space-between; align-items: center; gap: 64px; padding: 64px 4% 68px 0 }
+.intro { max-width: 660px }
+h1,h2,.features h3 { font: 400 1rem/1.1 var(--display); letter-spacing: -.035em }
+h1 { font-size: clamp(3rem,6.5vw,5.4rem); letter-spacing: -.06em }
+h1 span { color: var(--sub); font: 400 .32em var(--sans); letter-spacing: .06em; margin-left: .15em; white-space: nowrap }
+.role { font-size: 1.15rem; margin-top: 10px; font-weight: 500 }
+.role a, .links, .contacts { color: var(--accent) }
+.focus { color: var(--sub); margin: 18px 0 22px; max-width: 60ch; font-size: 1.08rem }
+.portrait { width: 21%; aspect-ratio: 1; object-fit: cover; border-radius: 50% }
+.contacts,.links { gap: 6px 21px; flex-wrap: wrap; font-size: .9rem; font-weight: 500 }
+.contacts a::after, .software h3::after { content: ' ↗'; font: 400 .92em var(--sans) }
+main section + section { margin-top: 72px }
+.heading { gap: 16px; padding-bottom: 15px; border-bottom: 1px solid var(--ink) }
+h2 { font-size: 2.15rem }
+.features,.software { display: grid; gap: 26px; padding-top: 24px }
+.features { grid-template-columns: repeat(3,minmax(0,1fr)) }
+.software { grid-template-columns: repeat(2,minmax(0,1fr)) }
+.features article, .features article > div { display: flex; flex-direction: column }
+.features article > div { flex: 1 }
+.scene { display: block; margin-bottom: 18px; overflow: hidden; border-radius: 4px; cursor: zoom-in }
+.scene video { display: block; width: 100%; aspect-ratio: 1.72; object-fit: cover }
+.phone video { object-position: center 52% }
+body:has(#viewer[open]) { overflow: hidden }
+#viewer { max-width: 92vw; max-height: 94dvh; border: 0; background: var(--bg); color: var(--ink); padding: 0; border-radius: 12px }
+#viewer::backdrop { background: #090908cf }
+#viewer form { display: flex; justify-content: space-between; align-items: center; padding: 6px 14px; gap: 16px }
+#viewer h2 { font: 500 .95rem var(--sans); letter-spacing: normal }
+#viewer-caption { font-size: .87rem; color: var(--sub); padding: 0 14px 12px; white-space: pre-line }
+#viewer-caption:not([hidden]) + video { max-height: calc(92dvh - 116px) }
+#viewer button { min-height: 44px; font-size: .9rem; white-space: nowrap }
+#viewer video { display: block; width: auto; height: auto; max-width: 92vw; max-height: calc(92dvh - 56px); margin: auto }
+.meta { font: 500 .77rem/1.55 var(--mono); color: var(--sub) }
+strong { color: var(--accent); font-weight: 600 }
+.features strong::before { content: ' · ' }
+.features h3 { font-size: 2rem; margin: 6px 0 8px }
+article p, .software p, dd { font-size: .95rem; color: var(--sub) }
+.features p { margin-bottom: 15px }
+.links { gap: 6px 16px; margin-top: auto; font-size: .87rem }
+.search { display: flex; align-items: center; gap: 8px; color: var(--sub); font-size: .9rem; padding: 7px 12px; border: 1px solid var(--line); border-radius: 5px }
+.search input { width: 180px; min-width: 0; color: var(--ink) }
+.search:focus-within { border-color: var(--accent) }
+input::placeholder { color: var(--sub) }
+#status:not(:empty) { color: var(--sub); margin: 18px 0 }
+#papers article, dl > div { display: grid; border-bottom: 1px solid var(--line); padding: 23px 0 }
+dl > div { grid-template-columns: 170px 1fr; gap: 20px }
+#papers article { grid-template-columns: 192px minmax(0,1fr); gap: 26px }
+#papers .meta { margin-bottom: 4px }
+#papers strong { margin-left: 5px }
+#papers article > .meta strong { display: block; margin-left: 0 }
+.paper-preview {
+  display: block; position: relative; align-self: center;
+  width: 100%; aspect-ratio: 3/2; border-radius: 4px; overflow: hidden;
+  object-fit: cover; background: var(--line);
+}
+.paper-preview img, .paper-preview video {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.paper-preview.fit, .paper-preview.fit > * { object-fit: contain; background: white }
+.paper-preview video:not(.ready) { visibility: hidden }
+h3 { font-size: 1.09rem; line-height: 1.35; font-weight: 600; letter-spacing: -.015em }
+#papers p { margin: 6px 0; font-size: .89rem }
+b { color: var(--ink); font-weight: 600 }
+#expand { color: var(--accent); font-size: .92rem; font-weight: 500; margin-top: 20px; padding: 5px 0 }
+#expand:hover { text-decoration: underline }
+.software h3 { margin-bottom: 7px; color: var(--accent) }
+.software a:hover { text-decoration: none }
+.software a:hover h3 { text-decoration: underline }
+dt { font: .83rem/1.8 var(--mono); color: var(--sub) }
+dd b { display: block; font-size: 1.03rem }
+footer { font-size: .87rem; padding-top: 32px }
 
-html, body {
-    font-family: Georgia, "Times New Roman", Times, serif;
-    padding: 0;
-    margin: 0;
-    background-color: rgb(236, 236, 236);
-    color: #333;
-    box-shadow: 0 0 100px #aaa inset;
+@media(max-width: 959px) {
+  .bio { gap: 36px; padding: 44px 0 }
+  .features, .software { gap: 18px }
 }
-
-h1 {
-    font-family: 'Roboto Condensed', sans-serif;
-    font-size: 3em;
-    font-weight: 900;
-    text-align: center;
-    margin: 0;
-    margin-bottom: 0.4em;
+@media(max-width: 760px) {
+  .page { width: 90% }
+  header { gap: 16px; padding: 16px 0 }
+  nav { font-size: .82rem; gap: 14px }
+  .mark svg { width: 32px }
+  .features,.software { grid-template-columns: 1fr; gap: 28px }
+  .features h3 { font-size: 1.7rem }
+  .features p { margin-bottom: 9px }
+  .scene { margin-bottom: 12px }
+  .role { font-size: 1rem }
+  .focus { font-size: 1rem }
+  main section + section { margin-top: 48px }
+  h2 { font-size: 1.73rem }
+  #papers article { grid-template-columns: 140px minmax(0,1fr); gap: 16px; padding: 18px 0 }
+  dl > div { grid-template-columns: 1fr; gap: 6px; padding: 18px 0 }
+  .contacts { gap: 10px 18px }
 }
-
-h2 {
-    font-family: 'Roboto Condensed', sans-serif;
-    font-size: 2em;
-    font-weight: 900;
-    margin-top: 2em;
-    margin-bottom: .1em;
-}
-
-main {
-    display: block;
-    position: relative;
-    width: 90%;
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-hr {
-    display: block;
-    width: 100%;
-    height: 1px;
-    margin: 0.8em auto;
-    border: 0;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
-}
-
-p {
-    font-size: 1em;
-    line-height: 1.4em;
-    text-align: justify;
-    margin: 0;
-    font-weight: 200;
-}
-
-a {
-    opacity: .77;
-    color: #0076df;
-}
-a:hover {
-    opacity: 1;
-}
-
-footer {
-    font-size: .8em;
-    color: gray;
-    margin-top: 8em;
-    padding-top: .5em;
-    padding-bottom: 2em;
-    border-top: 1px solid #aaa;
-}
-
-article {
-    margin-top: 0;
-    margin-bottom: 0;
-}
-article header {
-    font-size: 1.1em;
-    font-weight: 900;
-}
-article p {
-    font-size: 1em;
-}
-
-p[role="sub-title"] {
-    font-size: .9em;
-    text-align: left;
-}
-p[role="sub-title"] span {
-    color: black;
-    font-weight: 300;
-    margin-left: .3em;
-}
-p[role="sub-title"] span.conference {
-    color: black;
-    margin-left: .5em;
-}
-p[role="sub-title"] b {
-    font-weight: 900;
-    margin-left: .3em;
-}
-p[role="sub-title"] a {
-    color: #0076df;
-    font-weight: 300;
-    margin-left: .3em;
-    text-decoration: none;
-}
-p[role="content"] {
-    font-size: 1em;
-    margin-top: .3em;
-}
-
-.small_hr {
-    width: 80%;
+@media(max-width: 580px) {
+  .bio { display: block; position:relative; padding: 32px 0 38px; margin: 0 }
+  .portrait { width: 19%; position: absolute; top: 34px; right: 0 }
+  h1 { font-size: clamp(1.82rem,8.5vw,2.7rem); padding-right: 20% }
+  h1 span { font-size: .46em }
+  .role { font-size: .89rem; margin-top: 7px; padding-right: 20% }
+  .role span { display: none }
+  .role a { display: block }
+  .contacts { font-size: .85rem }
+  .focus { font-size: .94rem; margin: 16px 0 }
+  .mark svg { width: 30px }
+  nav { gap: 13px; font-size: .77rem }
+  nav a:first-child { display: none }
+  #publications .heading { flex-direction: column; align-items: stretch }
+  .search input { flex: 1; font-size: 1rem }
+  #papers article { grid-template-columns: 32% minmax(0,1fr); gap: 6px 14px }
+  #papers article > div:last-child { display: contents }
+  #papers .paper-preview { grid-row: 1/3; align-self: start; aspect-ratio: 1.15 }
+  #papers .paper-preview.fit { aspect-ratio: 1.5 }
+  #papers .meta { margin: 0; font-size: .72rem }
+  #papers h3 { font-size: .98rem; overflow-wrap: anywhere }
+  #papers article > .meta, #papers article > .meta + div h3,
+  #papers p, #papers .links { grid-column: 1/-1 }
+  #papers article > .meta strong { display: inline; margin-left: 5px }
+  #papers p { margin: 2px 0 }
+  h2 { font-size: 1.35rem }
+  .heading { gap: 5px; padding-bottom: 7px }
+  .features .meta { font-size: .72rem }
+  footer { font-size: .75rem }
 }
