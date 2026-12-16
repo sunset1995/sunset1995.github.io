@@ -76,6 +76,7 @@ input::placeholder { color: var(--sub) }
 #papers article, dl > div { display: grid; border-bottom: 1px solid var(--line); padding: 23px 0 }
 dl > div { grid-template-columns: 170px 1fr; gap: 20px }
 #papers article { grid-template-columns: 192px minmax(0,1fr); gap: 26px }
+#papers p a:not(:hover) { text-decoration: underline dotted var(--line); text-underline-offset: .2em }
 #papers .meta { margin-bottom: 4px }
 #papers strong { margin-left: 5px }
 #papers article > .meta strong { display: block; margin-left: 0 }
