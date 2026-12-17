@@ -72,7 +72,7 @@
             <div>
               <div class="meta">NeurIPS 2026 <strong>Spotlight</strong></div>
               <h3><a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">TTB</a></h3>
-              <p>TTB bakes the cross-view attention layers of regression-based Transformers into MLPs. It trades extra reconstruction time for fast, high-quality rendering.</p>
+              <p>TTB bakes the cross-view attention layers of regression-based view-synthesis Transformers into MLPs. It trades extra prefill time for fast, high-quality rendering.</p>
               <div class="links">
                 <a href="https://test-time-baking.github.io/" target="_blank" rel="noopener noreferrer">Project</a>
                 <a href="https://arxiv.org/abs/2611.17331" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -88,7 +88,7 @@
             <div>
               <div class="meta">arXiv 2026</div>
               <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM</a></h3>
-              <p>DVSM is a regression-based, decoder-only Transformer. It directly predicts pixel colors from input photos and a target camera pose, without generative sampling.</p>
+              <p>DVSM is a regression-based, decoder-only Transformer for novel view synthesis. It uses input photos to prefill a KV cache, then decodes an image for each camera pose query.</p>
               <div class="links">
                 <a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">Paper</a>
                 <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
