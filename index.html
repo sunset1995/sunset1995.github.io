@@ -86,7 +86,7 @@
               <video muted loop playsinline preload="none" poster="media/dvsm.jpg" src="media/dvsm.mp4" aria-label="A camera move around a dinosaur skeleton in a museum"></video>
             </a>
             <div>
-              <div class="meta">arXiv 2026</div>
+              <div class="meta">ICLR 2027</div>
               <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM</a></h3>
               <p>DVSM is a regression-based, decoder-only Transformer for novel view synthesis. It uses input photos to prefill a KV cache, then decodes an image for each camera pose query.</p>
               <div class="links">
@@ -123,6 +123,49 @@
         </div>
         <p id="status" role="status"></p>
         <div id="papers">
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/dvsm.mp4" aria-label="Preview DVSM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/dvsm.jpg" alt="A dinosaur skeleton viewed from different angles">
+            </button>
+            <div>
+              <div class="meta">ICLR 2027</div>
+              <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM: Decoder-only View Synthesis Model Done Right</a></h3>
+              <p>
+                <b>Cheng Sun</b>,
+                <a href="https://jaesung-choe.github.io/" target="_blank" rel="noopener noreferrer">Jaesung Choe</a>,
+                <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener noreferrer">Min-Hung Chen</a>,
+                <a href="https://ryohachiuma.github.io/" target="_blank" rel="noopener noreferrer">Ryo Hachiuma</a>,
+                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener noreferrer">Yu-Chiang Frank Wang</a>
+              </p>
+              <div class="links">
+                <a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
+                <a href="https://huggingface.co/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Model</a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/3am.mp4" aria-label="Preview 3AM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/3am.jpg" alt="A desk mask tracked as the camera moves">
+            </button>
+            <div>
+              <div class="meta">ICLR 2027</div>
+              <h3><a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">3AM: 3egment Anything with Geometric Consistency in Videos</a></h3>
+              <p>
+                <a href="https://jayisaking.github.io/" target="_blank" rel="noopener noreferrer">Yang-Che Sun</a>,
+                <b>Cheng Sun</b>,
+                <a href="https://linjohnss.github.io/" target="_blank" rel="noopener noreferrer">Chin-Yang Lin</a>,
+                <a href="https://fuenyang1127.github.io/" target="_blank" rel="noopener noreferrer">Fu-En Yang</a>,
+                <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener noreferrer">Min-Hung Chen</a>,
+                <a href="https://sites.google.com/site/yylinweb/" target="_blank" rel="noopener noreferrer">Yen-Yu Lin</a>,
+                <a href="https://yulunalexliu.github.io/" target="_blank" rel="noopener noreferrer">Yu-Lun Liu</a>
+              </p>
+              <div class="links">
+                <a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2601.08831" target="_blank" rel="noopener noreferrer">Paper</a>
+              </div>
+            </div>
+          </article>
           <article hidden>
             <!-- Add a paper-preview image here to include OmegaMotion in the list. -->
             <div>
@@ -220,23 +263,43 @@
             </div>
           </article>
           <article>
-            <button class="paper-preview" type="button" data-video="media/papers/dvsm.mp4" aria-label="Preview DVSM" aria-pressed="false">
-              <img loading="lazy" decoding="async" src="media/papers/dvsm.jpg" alt="A dinosaur skeleton viewed from different angles">
+            <button class="paper-preview" type="button" data-video="media/papers/qrender.mp4" aria-label="Preview Quantile Rendering" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/qrender.jpg" alt="A guitar in a rendered feature map and the corresponding camera image">
             </button>
             <div>
-              <div class="meta">arXiv 2026</div>
-              <h3><a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">DVSM: Decoder-only View Synthesis Model Done Right</a></h3>
+              <div class="meta">TMLR</div>
+              <h3><a href="https://jaesung-choe.github.io/qrender/" target="_blank" rel="noopener noreferrer">Quantile Rendering: Efficiently Embedding Language Features on 3D Gaussian Splatting</a></h3>
               <p>
+                <a href="https://jeongyw12382.github.io/" target="_blank" rel="noopener noreferrer">Yoonwoo Jeong</a>,
                 <b>Cheng Sun</b>,
-                <a href="https://jaesung-choe.github.io/" target="_blank" rel="noopener noreferrer">Jaesung Choe</a>,
-                <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener noreferrer">Min-Hung Chen</a>,
-                <a href="https://ryohachiuma.github.io/" target="_blank" rel="noopener noreferrer">Ryo Hachiuma</a>,
-                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener noreferrer">Yu-Chiang Frank Wang</a>
+                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener noreferrer">Yu-Chiang Frank Wang</a>,
+                <a href="https://cvlab.postech.ac.kr/~mcho/" target="_blank" rel="noopener noreferrer">Minsu Cho</a>,
+                <a href="https://jaesung-choe.github.io/" target="_blank" rel="noopener noreferrer">Jaesung Choe</a>
               </p>
               <div class="links">
-                <a href="https://arxiv.org/abs/2605.29891" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a href="https://github.com/NVlabs/DVSM" target="_blank" rel="noopener noreferrer">Code</a>
-                <a href="https://huggingface.co/nvidia/DVSM" target="_blank" rel="noopener noreferrer">Model</a>
+                <a href="https://jaesung-choe.github.io/qrender/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2512.20927" target="_blank" rel="noopener noreferrer">Paper</a>
+                <a href="https://jaesung-choe.github.io/qrender/videos/teaser.mp4" target="_blank" rel="noopener noreferrer">Video</a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <button class="paper-preview" type="button" data-video="media/papers/mv-sam.mp4" aria-label="Preview MV-SAM" aria-pressed="false">
+              <img loading="lazy" decoding="async" src="media/papers/mv-sam.jpg" alt="A monitor segmented across multiple views">
+            </button>
+            <div>
+              <div class="meta">TMLR</div>
+              <h3><a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">MV-SAM: Multi-view Promptable Segmentation using Pointmap Guidance</a></h3>
+              <p>
+                <a href="https://jeongyw12382.github.io/" target="_blank" rel="noopener noreferrer">Yoonwoo Jeong</a>,
+                <b>Cheng Sun</b>,
+                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener noreferrer">Yu-Chiang Frank Wang</a>,
+                <a href="https://cvlab.postech.ac.kr/~mcho/" target="_blank" rel="noopener noreferrer">Minsu Cho</a>,
+                <a href="https://jaesung-choe.github.io/" target="_blank" rel="noopener noreferrer">Jaesung Choe</a>
+              </p>
+              <div class="links">
+                <a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">Project</a>
+                <a href="https://arxiv.org/abs/2601.17866" target="_blank" rel="noopener noreferrer">Paper</a>
               </div>
             </div>
           </article>
@@ -257,48 +320,6 @@
                 <a href="https://peterjohnsonhuang.github.io/openvoxel-pages/" target="_blank" rel="noopener noreferrer">Project</a>
                 <a href="https://arxiv.org/abs/2601.09575" target="_blank" rel="noopener noreferrer">Paper</a>
                 <a href="https://github.com/NVlabs/OpenVoxel" target="_blank" rel="noopener noreferrer">Code</a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <button class="paper-preview" type="button" data-video="media/papers/mv-sam.mp4" aria-label="Preview MV-SAM" aria-pressed="false">
-              <img loading="lazy" decoding="async" src="media/papers/mv-sam.jpg" alt="A monitor segmented across multiple views">
-            </button>
-            <div>
-              <div class="meta">arXiv 2026</div>
-              <h3><a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">MV-SAM: Multi-view Promptable Segmentation using Pointmap Guidance</a></h3>
-              <p>
-                <a href="https://jeongyw12382.github.io/" target="_blank" rel="noopener noreferrer">Yoonwoo Jeong</a>,
-                <b>Cheng Sun</b>,
-                <a href="https://vllab.ee.ntu.edu.tw/ycwang.html" target="_blank" rel="noopener noreferrer">Yu-Chiang Frank Wang</a>,
-                <a href="https://cvlab.postech.ac.kr/~mcho/" target="_blank" rel="noopener noreferrer">Minsu Cho</a>,
-                <a href="https://jaesung-choe.github.io/" target="_blank" rel="noopener noreferrer">Jaesung Choe</a>
-              </p>
-              <div class="links">
-                <a href="https://jaesung-choe.github.io/mv_sam/" target="_blank" rel="noopener noreferrer">Project</a>
-                <a href="https://arxiv.org/abs/2601.17866" target="_blank" rel="noopener noreferrer">Paper</a>
-              </div>
-            </div>
-          </article>
-          <article>
-            <button class="paper-preview" type="button" data-video="media/papers/3am.mp4" aria-label="Preview 3AM" aria-pressed="false">
-              <img loading="lazy" decoding="async" src="media/papers/3am.jpg" alt="A desk mask tracked as the camera moves">
-            </button>
-            <div>
-              <div class="meta">arXiv 2026</div>
-              <h3><a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">3AM: 3egment Anything with Geometric Consistency in Videos</a></h3>
-              <p>
-                <a href="https://jayisaking.github.io/" target="_blank" rel="noopener noreferrer">Yang-Che Sun</a>,
-                <b>Cheng Sun</b>,
-                <a href="https://linjohnss.github.io/" target="_blank" rel="noopener noreferrer">Chin-Yang Lin</a>,
-                <a href="https://fuenyang1127.github.io/" target="_blank" rel="noopener noreferrer">Fu-En Yang</a>,
-                <a href="https://minhungchen.netlify.app/" target="_blank" rel="noopener noreferrer">Min-Hung Chen</a>,
-                <a href="https://sites.google.com/site/yylinweb/" target="_blank" rel="noopener noreferrer">Yen-Yu Lin</a>,
-                <a href="https://yulunalexliu.github.io/" target="_blank" rel="noopener noreferrer">Yu-Lun Liu</a>
-              </p>
-              <div class="links">
-                <a href="https://jayisaking.github.io/3AM-Page/" target="_blank" rel="noopener noreferrer">Project</a>
-                <a href="https://arxiv.org/abs/2601.08831" target="_blank" rel="noopener noreferrer">Paper</a>
               </div>
             </div>
           </article>

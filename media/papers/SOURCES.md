@@ -2,6 +2,7 @@
 
 These small clips and stills come from the project pages, repositories and coauthor sites linked below. TTB, DVSM and SVRaster use shorter or lower-resolution copies of the featured videos in the parent directory. The TTB preview crops the phone recording to the scene.
 
+- [qrender](https://jaesung-choe.github.io/qrender/videos/teaser.mp4) pairs the rendered feature map with the camera view from 0:22.5 to 0:29.5.
 - [scal3r](https://linjohnss.github.io/images/Lin2026SCA.mp4)
 - [g2lf](https://research.nvidia.com/labs/amri/projects/g2lf/media/videos/GY1_720p.mp4)
 - [openvoxel](https://peterjohnsonhuang.github.io/openvoxel-pages/media/release/hero-orbit.mp4)
